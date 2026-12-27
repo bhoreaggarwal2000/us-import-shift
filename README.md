@@ -49,7 +49,7 @@ Python 3 with no extra packages. The first run downloads the data from UN Comtra
 
 ## Sources and related research
 
-[UN Comtrade](https://comtradeplus.un.org/), downloaded December 26, 2026. See also [Alfaro and co-authors on the reallocation of US supply chains](https://www.nber.org/papers/w34490) and a [Harvard working paper on rerouting through Vietnam](https://www.hbs.edu/ris/Publication%20Files/24-072_a96d360e-a0c6-4f89-ad55-d1e1a7371617.pdf).
+[UN Comtrade](https://comtradeplus.un.org/), downloaded December 26, 2026. See also [Alfaro and co-authors on the reallocation of US supply chains](https://www.nber.org/papers/w34490) and a [Harvard working paper on rerouting through Vietnam](https://www.hks.harvard.edu/centers/cid/publications/exports-disguise-trade-rerouting-during-us-china-trade-war).
 
 `web/supply.js` is the script behind the interactive page.
 
